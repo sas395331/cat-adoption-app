@@ -37,13 +37,13 @@ with col1:
 
 with col2:
     is_sterilized = st.selectbox(
-        "去勢・避妊手術", options=["Yes", "No"],
-        format_func=lambda x: "手術済み" if x == "Yes" else "未手術"
+        "去勢・避妊手術", options=["YES", "NO"],
+        format_func=lambda x: "手術済み" if x == "YES" else "未手術"
     )
     hair_type = st.selectbox(
-        "毛の長さ", options=["Shorthair", "Medium Hair", "Longhair"],
+        "毛の長さ", options=["Short", "Medium Hair", "Longhair"],
         format_func=lambda x: {
-            "Shorthair": "短毛（ショートヘア）",
+            "Short": "短毛（ショートヘア）",
             "Medium Hair": "中毛（ミディアム）",
             "Longhair": "長毛（ロングヘア）"
         }[x]
